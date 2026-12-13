@@ -37,6 +37,10 @@ A complete Cisco SDA wireless guest access deployment in EVE-NG — from the ini
 
 https://github.com/user-attachments/assets/3e413c7f-5454-4fcc-8386-12beb870721a
 
+## 🧪 Lab repositories
+
+- **[sda-labs](https://github.com/cperezgo-net/sda-labs)** — Cisco SD-Access labs in EVE-NG: fabric, wireless, ISE, TrustSec, and SD-WAN integration. Each lab has the explanation, topic list, playable preview, and full video.
+
 ## 📺 More lab videos
 
 |  |  |
